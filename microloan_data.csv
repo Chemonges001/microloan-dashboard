@@ -1,0 +1,21 @@
+Customer_ID,Age,Gender,County,Loan_Amount,Loan_Term_Months,Interest_Rate,Monthly_Income,Employment_Status,Loan_Purpose,Default_Status
+C001,28,Male,Nairobi,50000,12,12.5,45000,Employed,Business,No
+C002,34,Female,Kiambu,75000,18,13.0,52000,Self-Employed,Education,No
+C003,22,Male,Nakuru,20000,6,14.5,20000,Unemployed,Personal,Yes
+C004,45,Female,Mombasa,120000,24,11.0,80000,Employed,Home Improvement,No
+C005,31,Male,Kisumu,60000,12,13.5,40000,Self-Employed,Business,No
+C006,29,Female,Eldoret,30000,9,15.0,25000,Unemployed,Medical,Yes
+C007,38,Male,Nairobi,90000,18,12.0,70000,Employed,Business,No
+C008,27,Female,Nakuru,25000,6,14.0,22000,Self-Employed,Personal,Yes
+C009,50,Male,Kiambu,150000,24,10.5,90000,Employed,Home Improvement,No
+C010,33,Female,Kisumu,45000,12,13.2,35000,Employed,Education,No
+C011,26,Male,Eldoret,28000,9,14.8,23000,Unemployed,Medical,Yes
+C012,41,Female,Mombasa,110000,18,11.5,75000,Employed,Business,No
+C013,36,Male,Nairobi,80000,12,12.8,60000,Self-Employed,Business,No
+C014,30,Female,Nakuru,35000,6,13.9,27000,Employed,Personal,No
+C015,24,Male,Kisumu,22000,6,15.2,21000,Unemployed,Education,Yes
+C016,48,Female,Kiambu,140000,24,10.8,85000,Employed,Home Improvement,No
+C017,35,Male,Eldoret,65000,12,13.1,48000,Self-Employed,Business,No
+C018,29,Female,Mombasa,40000,9,14.3,30000,Unemployed,Medical,Yes
+C019,42,Male,Nairobi,100000,18,11.9,72000,Employed,Business,No
+C020,37,Female,Kisumu,55000,12,13.4,38000,Self-Employed,Education,No
